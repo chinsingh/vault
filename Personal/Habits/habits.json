@@ -1,0 +1,10 @@
+{
+  "habits": [
+    { "name": "Wake up on time", "type": "morning" },
+    { "name": "Morning routine", "type": "morning" },
+    { "name": "Exercise", "type": "morning" },
+    { "name": "Journal", "type": "morning" },
+    { "name": "Reading", "type": "evening" }
+  ],
+  "log": {}
+}
